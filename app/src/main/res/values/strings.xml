@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WA Glass Studio</string>
+    <string name="studio_full_title">WhatsApp iOS 26 — Liquid Glass Theme Studio</string>
+    <string name="transparency_notice">Standalone theme editor &amp; interactive simulator. Changes do not automatically modify official WhatsApp.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "WA Glass Studio",
+  "description": "WhatsApp iOS 26 Liquid Glass Theme Studio for customizing, simulating, saving, and exporting WhatsApp-inspired themes and wallpapers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
